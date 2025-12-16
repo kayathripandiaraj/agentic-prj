@@ -1,1 +1,1 @@
-# agentic-prj
+# project
